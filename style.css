@@ -127,3 +127,16 @@ body {
   flex-direction: column;
   gap: 5px;
 }
+
+/* DESKTOP */
+@media (min-width: 992px) {
+  .card .card__body .colorset .colorset__item--red {
+    width: 10%;
+  }
+  .card .card__body .colorset .colorset__item--blue {
+    width: 10%;
+  }
+  .card .card__body .colorset .colorset__item--green {
+    width: 10%;
+  }
+}
