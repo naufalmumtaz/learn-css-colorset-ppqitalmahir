@@ -1,0 +1,129 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #e4e4e4;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  font-size: 14px;
+}
+
+.card {
+  width: 90%;
+  margin: auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 10px 1px rgba(0, 0, 0, 0.1);
+}
+
+.card .card__body h2 {
+  text-align: center;
+  color: #131a25;
+}
+
+.card .card__body p {
+  text-align: center;
+  color: #505055;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.card .card__body .colorset {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* COLORSET RED */
+.card .card__body .colorset .colorset__item--red {
+  width: 25%;
+  height: 200px;
+  background-image: linear-gradient(to bottom, red, rgb(157, 0, 0)) !important;
+  padding-top: 0px;
+  padding-bottom: 40px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.card .card__body .colorset .colorset__item--red .colorset__item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(255, 178, 178);
+  border: 1.5px solid black;
+  border-radius: 7px;
+}
+.card .card__body .colorset .colorset__item--red .colorset__item-head {
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  border-radius: 7px;
+}
+
+/* COLORSET GREEN */
+.card .card__body .colorset .colorset__item--green {
+  width: 25%;
+  height: 200px;
+  background-image: linear-gradient(
+    to bottom,
+    rgb(0, 255, 0),
+    green
+  ) !important;
+  padding-top: 0px;
+  padding-bottom: 40px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.card .card__body .colorset .colorset__item--green .colorset__item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(148, 243, 148);
+  border: 1.5px solid black;
+  border-radius: 7px;
+}
+.card .card__body .colorset .colorset__item--green .colorset__item-head {
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  border-radius: 7px;
+}
+
+/* COLORSET RED */
+.card .card__body .colorset .colorset__item--blue {
+  width: 25%;
+  height: 200px;
+  background-image: linear-gradient(to bottom, blue, rgb(0, 0, 109)) !important;
+  padding-top: 0px;
+  padding-bottom: 40px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.card .card__body .colorset .colorset__item--blue .colorset__item-inner {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(138, 138, 255);
+  border: 1.5px solid black;
+  border-radius: 7px;
+}
+.card .card__body .colorset .colorset__item--blue .colorset__item-head {
+  width: 100%;
+  height: 40px;
+  background-color: white;
+  border-radius: 7px;
+}
+
+.card .card__body .information {
+  padding: 20px;
+}
+
+.card .card__body .information ul {
+  padding-right: 20px;
+  padding-left: 20px;
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
